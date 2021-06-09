@@ -4,7 +4,7 @@ Welcome to the bitvisor-kconfig wiki!
 currently, there is no implementation of mconf for bitvisor. Use a linux mconf.
 ```
 # cd bitvisor-kconfig
-# $(path_to_linux_kernel)/scripts/kconfig/mconf ./Kconfig
+# make config MCONF=$(path_to_linux_kernel)/scripts/kconfig/mconf
 ```
 The mconf generates `.config` at bitvisor-kconfig/.config
 
